@@ -1,0 +1,300 @@
+# CORPSTAGE CANONICAL FIELD REGISTRY
+
+# Version: v1.0.0
+
+# Status: AUTHORITATIVE ENTERPRISE METADATA REGISTRY
+
+ghg_scope_1_emissions:
+label: Scope 1 Emissions
+short_label: Scope 1
+category: ESG
+ontology_group: emissions
+datatype: decimal
+precision: 18,4
+unit: tCO2e
+description: Direct greenhouse gas emissions from owned or controlled sources.
+frameworks:
+- CSRD
+- ESRS_E1
+- GRI_305_1
+- SEC_CLIMATE
+synonyms:
+- Direct Emissions
+- GHG Scope I
+- Scope One Emissions
+validation:
+min: 0
+tags:
+- emissions
+- carbon
+- climate
+
+ghg_scope_2_emissions:
+label: Scope 2 Emissions
+short_label: Scope 2
+category: ESG
+ontology_group: emissions
+datatype: decimal
+precision: 18,4
+unit: tCO2e
+description: Indirect greenhouse gas emissions from purchased electricity and energy.
+frameworks:
+- CSRD
+- ESRS_E1
+- GRI_305_2
+synonyms:
+- Purchased Electricity Emissions
+- Energy Emissions
+validation:
+min: 0
+tags:
+- emissions
+- electricity
+- climate
+
+ghg_scope_3_emissions:
+label: Scope 3 Emissions
+short_label: Scope 3
+category: ESG
+ontology_group: emissions
+datatype: decimal
+precision: 18,4
+unit: tCO2e
+description: Indirect value-chain greenhouse gas emissions.
+frameworks:
+- CSRD
+- ESRS_E1
+- GRI_305_3
+validation:
+min: 0
+tags:
+- emissions
+- supply_chain
+- climate
+
+water_consumption:
+label: Water Consumption
+short_label: Water
+category: ESG
+ontology_group: water
+datatype: decimal
+precision: 18,4
+unit: cubic_meters
+description: Total operational water consumption.
+frameworks:
+- GRI_303
+- CSRD
+synonyms:
+- Water Usage
+- Water Utilization
+validation:
+min: 0
+tags:
+- water
+- sustainability
+
+renewable_energy_percentage:
+label: Renewable Energy Percentage
+short_label: Renewable Energy
+category: ESG
+ontology_group: energy
+datatype: decimal
+precision: 5,2
+unit: percentage
+description: Percentage of total energy sourced from renewable energy.
+frameworks:
+- ESRS_E1
+- GRI_302
+validation:
+min: 0
+max: 100
+tags:
+- energy
+- renewables
+
+energy_consumption_kwh:
+label: Energy Consumption
+short_label: Energy Usage
+category: ESG
+ontology_group: energy
+datatype: decimal
+precision: 18,4
+unit: kwh
+description: Total operational energy consumption.
+frameworks:
+- GRI_302
+- ESRS_E1
+validation:
+min: 0
+tags:
+- energy
+- electricity
+
+ebitda_exposure:
+label: EBITDA Exposure
+short_label: EBITDA Risk
+category: Financial
+ontology_group: financial_risk
+datatype: decimal
+precision: 18,2
+unit: currency
+description: Estimated EBITDA exposure arising from ESG and operational risks.
+frameworks:
+- INTERNAL_FINANCIAL_MODEL
+validation:
+min: 0
+tags:
+- finance
+- risk
+- profitability
+
+carbon_tax_exposure:
+label: Carbon Tax Exposure
+short_label: Carbon Tax
+category: Financial
+ontology_group: carbon_risk
+datatype: decimal
+precision: 18,2
+unit: currency
+description: Estimated operational exposure to carbon taxation.
+validation:
+min: 0
+tags:
+- carbon
+- taxation
+- finance
+
+supplier_risk_score:
+label: Supplier Risk Score
+short_label: Supplier Risk
+category: Supplier
+ontology_group: supplier_risk
+datatype: decimal
+precision: 5,2
+unit: score
+description: Weighted supplier operational and ESG risk score.
+validation:
+min: 0
+max: 100
+tags:
+- supplier
+- risk
+- procurement
+
+validation_confidence_score:
+label: Validation Confidence Score
+short_label: Validation Confidence
+category: AI
+ontology_group: ai_validation
+datatype: decimal
+precision: 5,4
+unit: score
+description: Weighted confidence score combining OCR, AI extraction, and source trust.
+validation:
+min: 0
+max: 1
+tags:
+- ai
+- confidence
+- validation
+
+hallucination_risk_score:
+label: Hallucination Risk Score
+short_label: Hallucination Risk
+category: AI
+ontology_group: ai_governance
+datatype: decimal
+precision: 5,4
+unit: score
+description: Estimated probability of unsupported AI-generated content.
+validation:
+min: 0
+max: 1
+tags:
+- ai
+- governance
+- hallucination
+
+evidence_traceability_status:
+label: Evidence Traceability Status
+short_label: Traceability
+category: Evidence
+ontology_group: evidence
+datatype: enum
+description: Verification status of evidence traceability.
+allowed_values:
+- VERIFIED
+- PARTIALLY_VERIFIED
+- UNVERIFIED
+- SUPERSEDED
+tags:
+- evidence
+- audit
+
+document_source_trust_level:
+label: Document Source Trust Level
+short_label: Source Trust
+category: Evidence
+ontology_group: evidence_governance
+datatype: enum
+description: Trust classification of originating document source.
+allowed_values:
+- HIGH
+- MEDIUM
+- LOW
+- UNTRUSTED
+tags:
+- evidence
+- trust
+- governance
+
+retrieval_confidence_score:
+label: Retrieval Confidence Score
+short_label: Retrieval Confidence
+category: AI
+ontology_group: rag
+datatype: decimal
+precision: 5,4
+unit: score
+description: Confidence score for semantic retrieval operations.
+validation:
+min: 0
+max: 1
+tags:
+- rag
+- ai
+- retrieval
+
+reporting_materiality_score:
+label: Reporting Materiality Score
+short_label: Materiality
+category: Reporting
+ontology_group: reporting
+datatype: decimal
+precision: 5,2
+unit: score
+description: Weighted materiality score used for disclosure prioritization.
+validation:
+min: 0
+max: 100
+tags:
+- reporting
+- materiality
+- disclosure
+
+operational_alert_severity:
+label: Operational Alert Severity
+short_label: Alert Severity
+category: Operations
+ontology_group: operations
+datatype: enum
+description: Severity level of operational alerts.
+allowed_values:
+- LOW
+- MEDIUM
+- HIGH
+- CRITICAL
+tags:
+- operations
+- alerts
+- risk

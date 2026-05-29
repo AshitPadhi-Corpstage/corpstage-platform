@@ -1,0 +1,6 @@
+{
+  "name": "Corpstage Intelligence Platform",
+  "description": "Enterprise-grade AI-native ESG and Financial Intelligence operational system linking sustainability performance with corporate EBITDA indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

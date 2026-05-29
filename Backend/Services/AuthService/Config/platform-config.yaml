@@ -1,0 +1,17 @@
+cors:
+  allow_origins:
+    - "http://localhost:3000"
+    - "http://localhost:5173"
+  allow_credentials: true
+  allow_methods:
+    - "*"
+  allow_headers:
+    - "*"
+
+database:
+  url: "postgresql+asyncpg://corpstage:corpstage@localhost:5432/corpstage"
+
+auth:
+  jwt_algorithm: "HS256"
+  access_token_expiry_minutes: 60
+  refresh_token_expiry_days: 7

@@ -1,0 +1,285 @@
+Folder PATH listing for volume Local Disk
+Volume serial number is 0A8F-2D3E
+C:\CORPSTAGE\BACKEND
++---Services
+¦   +---AIService
+¦   ¦   ¦   ai-api.yaml
+¦   ¦   ¦   main.py
+¦   ¦   ¦   README.md
+¦   ¦   ¦   requirements.txt
+¦   ¦   ¦   
+¦   ¦   +---Config
+¦   ¦   ¦       platform-config.yaml
+¦   ¦   ¦       settings.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---middleware
+¦   ¦   ¦       logging.py
+¦   ¦   ¦       tenant.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---models
+¦   ¦   ¦       database.py
+¦   ¦   ¦       extraction.py
+¦   ¦   ¦       rag.py
+¦   ¦   ¦       scoring.py
+¦   ¦   ¦       validation.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---repositories
+¦   ¦   ¦       base_repository.py
+¦   ¦   ¦       extraction_repository.py
+¦   ¦   ¦       scoring_repository.py
+¦   ¦   ¦       validation_repository.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---routers
+¦   ¦   ¦       extraction.py
+¦   ¦   ¦       health.py
+¦   ¦   ¦       scoring.py
+¦   ¦   ¦       validation.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---schemas
+¦   ¦   ¦       extraction.py
+¦   ¦   ¦       rag.py
+¦   ¦   ¦       scoring.py
+¦   ¦   ¦       validation.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---services
+¦   ¦   ¦       ai_orchestrator.py
+¦   ¦   ¦       embedding_provider.py
+¦   ¦   ¦       extraction_engine.py
+¦   ¦   ¦       llm_provider.py
+¦   ¦   ¦       rag_engine.py
+¦   ¦   ¦       scoring_engine.py
+¦   ¦   ¦       validation_engine.py
+¦   ¦   ¦       vector_provider.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---tests
+¦   ¦           conftest.py
+¦   ¦           test_ai.py
+¦   ¦           __init__.py
+¦   ¦           
+¦   +---AuthService
+¦   ¦   ¦   auth-api.yaml
+¦   ¦   ¦   config.py
+¦   ¦   ¦   main.py
+¦   ¦   ¦   README.md
+¦   ¦   ¦   requirements.txt
+¦   ¦   ¦   
+¦   ¦   +---Config
+¦   ¦   ¦       platform-config.yaml
+¦   ¦   ¦       
+¦   ¦   +---Generated
+¦   ¦   ¦       README.md
+¦   ¦   ¦       
+¦   ¦   +---middleware
+¦   ¦   ¦       logging.py
+¦   ¦   ¦       tenant.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---models
+¦   ¦   ¦       auth_models.py
+¦   ¦   ¦       database.py
+¦   ¦   ¦       user.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---repositories
+¦   ¦   ¦       base_repository.py
+¦   ¦   ¦       user_repository.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---routers
+¦   ¦   ¦       auth.py
+¦   ¦   ¦       health.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---schemas
+¦   ¦   ¦       auth.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---services
+¦   ¦   ¦       auth_service.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---tests
+¦   ¦           conftest.py
+¦   ¦           test_auth.py
+¦   ¦           __init__.py
+¦   ¦           
+¦   +---IngestionService
+¦   ¦   ¦   auth-api.yaml
+¦   ¦   ¦   main.py
+¦   ¦   ¦   README.md
+¦   ¦   ¦   requirements.txt
+¦   ¦   ¦   
+¦   ¦   +---config
+¦   ¦   ¦       settings.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---middleware
+¦   ¦   ¦       logging.py
+¦   ¦   ¦       tenant.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---models
+¦   ¦   ¦       database.py
+¦   ¦   ¦       document.py
+¦   ¦   ¦       upload.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---repositories
+¦   ¦   ¦       base_repository.py
+¦   ¦   ¦       document_repository.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---routers
+¦   ¦   ¦       health.py
+¦   ¦   ¦       ingestion.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---schemas
+¦   ¦   ¦       document.py
+¦   ¦   ¦       upload.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---services
+¦   ¦   ¦       event_publisher.py
+¦   ¦   ¦       ingestion_service.py
+¦   ¦   ¦       ocr_provider.py
+¦   ¦   ¦       storage_provider.py
+¦   ¦   ¦       __init__.py
+¦   ¦   ¦       
+¦   ¦   +---tests
+¦   ¦           conftest.py
+¦   ¦           test_ingestion.py
+¦   ¦           __init__.py
+¦   ¦           
+¦   +---ReportingService
+¦   ¦   ¦   main.py
+¦   ¦   ¦   README.md
+¦   ¦   ¦   requirements.txt
+¦   ¦   ¦   
+¦   ¦   +---config
+¦   ¦   ¦       platform-config.yaml
+¦   ¦   ¦       settings.py
+¦   ¦   ¦       
+¦   ¦   +---middleware
+¦   ¦   ¦       tenant.py
+¦   ¦   ¦       
+¦   ¦   +---models
+¦   ¦   ¦       database.py
+¦   ¦   ¦       report.py
+¦   ¦   ¦       
+¦   ¦   +---repositories
+¦   ¦   ¦       base.py
+¦   ¦   ¦       report_repository.py
+¦   ¦   ¦       
+¦   ¦   +---routers
+¦   ¦   ¦       reporting.py
+¦   ¦   ¦       
+¦   ¦   +---schemas
+¦   ¦   ¦       report.py
+¦   ¦   ¦       
+¦   ¦   +---services
+¦   ¦   ¦       providers.py
+¦   ¦   ¦       
+¦   ¦   +---tests
+¦   ¦           test_endpoints.py
+¦   ¦           __init__.py
+¦   ¦           
+¦   +---TenantService
+¦       ¦   main.py
+¦       ¦   README.md
+¦       ¦   requirements.txt
+¦       ¦   
+¦       +---config
+¦       ¦       platform-config.yaml
+¦       ¦       settings.py
+¦       ¦       tenant-api.yaml
+¦       ¦       
+¦       +---middleware
+¦       ¦       logging.py
+¦       ¦       tenant.py
+¦       ¦       
+¦       +---models
+¦       ¦       base.py
+¦       ¦       tenant.py
+¦       ¦       
+¦       +---repositories
+¦       ¦       base.py
+¦       ¦       tenant_repo.py
+¦       ¦       
+¦       +---routers
+¦       ¦       tenant.py
+¦       ¦       
+¦       +---schemas
+¦       ¦       tenant.py
+¦       ¦       
+¦       +---services
+¦       ¦       tenant_service.py
+¦       ¦       
+¦       +---tests
+¦               test_tenant.py
+¦               
++---Shared
+    +---CommonModels
+    +---Config
+    ¦       config_loader.py
+    ¦       environment_manager.py
+    ¦       exceptions.py
+    ¦       init.py
+    ¦       platform-config.yaml
+    ¦       settings_manager.py
+    ¦       yaml_parser.py
+    ¦       __init__.py
+    ¦       
+    +---Database
+    ¦       base_model.py
+    ¦       database_manager.py
+    ¦       engine_factory.py
+    ¦       exceptions.py
+    ¦       init.py
+    ¦       migrations.py
+    ¦       session_manager.py
+    ¦       tenant_context.py
+    ¦       __init__.py
+    ¦       
+    +---Events
+    ¦       cloud_event.py
+    ¦       event_base.py
+    ¦       event_context.py
+    ¦       event_factory.py
+    ¦       event_publisher.py
+    ¦       event_registry.py
+    ¦       event_serializer.py
+    ¦       event_subscriber.py
+    ¦       exceptions.py
+    ¦       __init__.py
+    ¦       
+    +---Exceptions
+    +---Logging
+    ¦       audit_logger.py
+    ¦       correlation_context.py
+    ¦       exceptions.py
+    ¦       logger_factory.py
+    ¦       log_formatter.py
+    ¦       performance_logger.py
+    ¦       request_logger.py
+    ¦       __init__.py
+    ¦       
+    +---Security
+    ¦       authorization_manager.py
+    ¦       exceptions.py
+    ¦       jwt_manager.py
+    ¦       password_manager.py
+    ¦       permission_manager.py
+    ¦       role_manager.py
+    ¦       security_context.py
+    ¦       tenant_authorization.py
+    ¦       __init__.py
+    ¦       
+    +---Utils
